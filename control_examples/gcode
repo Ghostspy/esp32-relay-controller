@@ -1,0 +1,6 @@
+M141 S50   ; Set chamber to 50°C
+M106       ; Fan ON
+M107       ; Fan OFF
+M150 S255  ; LED ON
+M150 S0    ; LED OFF
+M112       ; Emergency stop
