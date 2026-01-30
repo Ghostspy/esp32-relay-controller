@@ -31,14 +31,14 @@
 // ============== CONFIGURATION ==============
 
 // WiFi Configuration
-const char* ssid = "gh-iot";
-const char* password = "littleorangemen";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // MQTT Configuration (optional)
 const char* mqtt_server = "192.168.1.179";
 const int mqtt_port = 1883;
-const char* mqtt_user = "ghost";
-const char* mqtt_pass = "L0g!tech";
+const char* mqtt_user = "mqtt_user";
+const char* mqtt_pass = "mqtt_password";
 const char* mqtt_client_id = "esp32_chamber_relay";
 
 // Relay Pin Definitions

@@ -6,10 +6,10 @@ Remote WiFi-controlled chamber heater, fan, and LED controller using ESP32 with 
 
 ### Main Components
 - **ESP32 Relay Board** (AC 90-250V with built-in relays)
-  - Example: ESP32-WROOM-32E 4-Way Relay Module
+  - Example: ESP32-WROOM-32E 4-Way Relay Module - `https://a.co/d/4sGwHSh`
   - Built-in AC/DC power supply
   - 4x Relay outputs (NO/NC/COM)
-- **DS18B20 Temperature Sensor** (waterproof recommended)
+- **DS18B20 Temperature Sensor** (waterproof recommended) - `https://a.co/d/h9oH9hQ`
 - **4.7kΩ Resistor** (for DS18B20 pull-up)
 - **24V DC Power Supply** (for loads) OR use AC power through relays
 
@@ -110,10 +110,10 @@ Yellow (Data)→ GPIO 4
 
 ### Common Configuration A (Most boards)
 ```cpp
-#define RELAY_1 16  // Heater
-#define RELAY_2 17  // Fan
-#define RELAY_3 18  // LEDs
-#define RELAY_4 19  // Spare
+#define RELAY_1 32  // Heater
+#define RELAY_2 33  // Fan
+#define RELAY_3 25  // LEDs
+#define RELAY_4 26  // Spare
 ```
 
 ### Alternative Configuration B
